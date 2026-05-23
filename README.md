@@ -56,6 +56,16 @@ pytest
 
 ## Project Structure
 ``` id="3u4fph"
+
+## Getting Started
+
+### Installation
+
+```bash
+git clone <PRIVATE_URL>
+cd Access-Learn
+pip install fastapi uvicorn pytest
+
 accesslearn/
 │
 ├── index.html
