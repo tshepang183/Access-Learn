@@ -39,6 +39,21 @@ The objectives of this project are:
 - JavaScript
 - LocalStorage
 
+## CI/CD Pipeline
+
+This project uses GitHub Actions for Continuous Integration and Continuous Deployment (CI/CD).
+
+### Features
+- Automated testing using pytest
+- Pull request validation
+- Branch protection rules
+- Automatic artifact generation on main branch
+
+### Running Tests Locally
+
+```bash
+pytest
+
 ## Project Structure
 ``` id="3u4fph"
 accesslearn/
