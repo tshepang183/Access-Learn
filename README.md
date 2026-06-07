@@ -12,7 +12,7 @@ Many students in developing countries struggle to access online learning platfor
 - limited access to laptops and computers
 - dependence on smartphones
 - digital literacy challenges
-
+Improved project documentation.
 AccessLearn addresses this problem by offering a lightweight learning platform with text-first educational resources and simple accessibility controls.
 
 ## Project Objectives
